@@ -1,0 +1,54 @@
+.empty-profile {
+    width: 100px;
+    height: 100px;
+    border-radius: 50%;
+    background-color: #ccc;
+  }
+  
+  .profile-picture {
+    position: relative;
+    display: inline-block;
+  }
+  
+  .profile-picture input[type="file"] {
+    position: absolute;
+    top: 0;
+    left: 0;
+    width: 100%;
+    height: 100%;
+    opacity: 0;
+    cursor: pointer;
+  }
+  
+  .profile-details {
+    margin-top: 20px;
+  }
+  
+  .validateaccount {
+    margin: 20px;
+    padding: 20px;
+    border: 1px solid #ccc;
+    border-radius: 5px;
+    background-color: #f9f9f9;
+  }
+  
+  .validate-content {
+    color: red;
+  }
+  
+  h1 {
+    margin: 10px 0;
+  }
+  
+  p {
+    margin: 5px 0;
+  }
+  
+  h4 {
+    cursor: pointer;
+    color: blue;
+    text-decoration: underline;
+  }
+  
+  /* Add any additional styling you need */
+  

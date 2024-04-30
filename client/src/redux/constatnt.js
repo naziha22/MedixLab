@@ -1,0 +1,1 @@
+export const urlBakend = "http://localhost:5000"

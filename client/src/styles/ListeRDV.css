@@ -1,0 +1,11 @@
+.pending {
+    background-color: yellow;
+}
+
+.accepted {
+    background-color: green;
+}
+
+.rejected {
+    background-color: red;
+}
